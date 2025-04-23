@@ -32,6 +32,7 @@ H: **New Agenda Point. Testing** not clear how works.
 J: explained that just running the file where the ``>>>`` tests are should work
 K: more expanded tests needed to test server interactions etc.. 
 
+### TODO 
 HKJ agreed on the followin TODO list:
 - [ ] K Update the TarXib_DB object to abide by the Schema
 - [ ] H send clear details of the schema
