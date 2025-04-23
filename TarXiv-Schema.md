@@ -74,6 +74,6 @@ Here we decouple the two but keep the same format so the photometry document wil
 
 ```
 
-### Future collections
+## Future collections
 
 In the future we will want to add a Sherlock collection. Best to do this in the ACME framework. 
