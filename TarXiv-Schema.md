@@ -1,14 +1,14 @@
-The TarXiv Schema follows a very similar format to the [Open Astronomy Catalogue Schema](https://github.com/astrocatalogs/schema).
+The TarXiv Schema follows a very similar **but not exactly the same** format to the [Open Astronomy Catalogue Schema](https://github.com/astrocatalogs/schema).
 
 The database is currently split into **two collections**, both indexed on the TNS name. 
 * An Object collection. It contains documents summarising the main information about each astrophysical event (see below)
 * A Lightcurve collection. This contains documents holding the lightcurve information (see below)
 
 ## Object Document format
-Here is a **working** example
+Here is a **working** example. The key difference is in the first key which **omits** the `SN` or `AT` designation which can be found in the `name`. That is because **we don't want the index to change after classification**
 
 ```
-  {"AT2025XXX":{
+  {"2025XXX":{
         "schema":"https://github.com/astrocatalogs/schema/README.md", 
         "name":"AT2025XXX",
         'sources': [{'name': 'atlas_twb', #ATLAS Transient Web Server,
