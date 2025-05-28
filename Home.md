@@ -1,5 +1,13 @@
+## :people_holding_hands: TarXiv Team
 
-### Accessing the Notebook example on the VM
+- **Heloise Stevance**: PM, Science Lead, extra coding hands | :telescope: ATLAS 
+- **Kyle Hart**: DB Engineer, RSE | :telescope: ASSA-SN
+- **Julien Peloton**: Dev Ops, RSE | :telescope:  ZTF
+ 
+
+---
+
+### Dev Notes: Accessing the Notebook example on the VM
 
 Julien opened the connection between the VM and the world for notebook - this means you can launch and try notebooks directly from the VM
 
