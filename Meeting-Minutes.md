@@ -1,3 +1,27 @@
+## 2025-06-03
+
+### Agenda 
+* PR [#22](https://github.com/tarxiv/tarxiv/pull/22)
+* [HFS] How are the metadata from different sources aggregated after every pull of data?
+
+* [KH] Once we settle metadata, windows, and integrate you guys' feedback I can start bulk pulls
+   - What type of "science" test do we want to do before this?
+      * Grab LC data from database:
+         - By name
+         - By date + type + filter
+      * Other?
+
+* Prioritize ToDo:
+   - Front end
+   - Create email client to replace the Gmail 
+
+:crab: I am onboarding Jack (RSE) next week **we need to split tasks** and see what would be best for him to work on first.
+
+:warning: Julien needs to give him access to DB. I can give him access to the TarXiv Org. 
+
+---
+
+
 ## 2025-04-23
 Kyle (K), Julien (J), Heloise (H)
 
