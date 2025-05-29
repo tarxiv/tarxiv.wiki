@@ -1,7 +1,8 @@
 ## 2025-06-03
 
 ### Agenda 
-* PR [#22](https://github.com/tarxiv/tarxiv/pull/22)
+* [PR #22](https://github.com/tarxiv/tarxiv/pull/22)
+* :brain: Reminder to not push API keys on GH - this is an open repo!
 * [HFS] How are the metadata from different sources aggregated after every pull of data?
 
 * [KH] Once we settle metadata, windows, and integrate you guys' feedback I can start bulk pulls
