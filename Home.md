@@ -1,4 +1,4 @@
-## :people_holding_hands: TarXiv Team
+## :busts_in_silhouette:  TarXiv Team
 
 - **Heloise Stevance**: PM, Science Lead, extra coding hands | :telescope: ATLAS 
 - **Kyle Hart**: DB Engineer, RSE | :telescope: ASSA-SN
