@@ -4,6 +4,17 @@
 - **Kyle Hart**: DB Engineer, RSE | :telescope: ASSA-SN
 - **Julien Peloton**: Dev Ops, RSE | :telescope:  ZTF
  
+## :dart: Our First Target - TarXiv 0.1
+
+It should:
+
+* Ingest new TNS object routinely
+* Grab and concatenate relevant Lightcurve and Metadata from ASAS-SN, ZTF, ATLAS (and TNS)
+* Have robust suite of tests
+* Have a basic API
+* Have a basic front-end
+* Have an autonomous email client (remove gmail)
+* Have a couple of scripts/notebooks showing scientific use (grabbing data, plotting lightcurves, basic queries)
 
 ---
 
