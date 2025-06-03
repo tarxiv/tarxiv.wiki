@@ -1,6 +1,6 @@
 ## 2025-06-03
 
-### Agenda 
+### :notebook: Agenda 
 * [PR #22](https://github.com/tarxiv/tarxiv/pull/22)
 * :brain: Reminder to not push API keys on GH - this is an open repo!
 * [HFS] How are the metadata from different sources aggregated after every pull of data?
@@ -16,9 +16,44 @@
    - Front end
    - Create email client to replace the Gmail 
 
-:crab: I am onboarding Jack (RSE) next week **we need to split tasks** and see what would be best for him to work on first.
+I am onboarding Jack (RSE) next week **we need to split tasks** and see what would be best for him to work on first.
+Julien needs to give him access to DB. I can give him access to the TarXiv Org. 
 
-:warning: Julien needs to give him access to DB. I can give him access to the TarXiv Org. 
+### :writing_hand: Minutes
+Kyle (K), Julien (J), Heloise (H)
+
+[J] found the problem with the GH secrets, it's to do with the paths. 
+[K] If GH secrets annoying we can use a closed repo for our config files instead of env. variables
+- [ ] [J] to fix issues with [PR #26](https://github.com/tarxiv/tarxiv/pull/26) - if not done in next couple days, review K's idea of a separate repo
+
+[H] Email client seems to be the next priority - K and J agree
+- [ ] [H] onboard Jack Leland next week and ask him to look at this
+- [ ] [H] Email J to introduce Jack to get him access to the dev server
+
+[K] has an additional collaborator who is a classic astronomer (Hawaii based). He gave science feedback.
+- [ ] [K] - write down that feedback on the wiki (or add the lad to the tarxiv org and ask him to do it)
+
+[J] wants to create CI that includes a test database deployment but not familiar with Couchbase. K says couchbase is very GUI based but can look into it
+- [ ] [K] Look at couchbase doc to see if can set up mini DB from CL
+
+[K] had some science questions:
+- To J: does ZTF not give nondets? [J]: yes but only after detections come through. For cone search can use `withupperlimits`. See issue [#28](https://github.com/tarxiv/tarxiv/issues/28)
+- To H: does ATLAS transient web server not provide FWHM? [H]: yes it does under the keys ``['lc']['major']`` also minor and phi.
+- [ ] [H]: Open discussion on tarxiv org with definitions of major, minor, phi and how calculated
+- To H: in the sherlock crossmatches, clarification on ``distance`` (that's distance between us and host, not between source and host) and ``catalogue_id`` which is where the name of the source in its home catalogue can be found, rather than some Sherlock internal ID
+
+[H] on comms - will start mailing list. Rest of comms can be centralised on GH. 
+
+[K] will add flag for most recent mag 9per filter) 
+
+[K] aliases are numbers and not very readable - annoying. Can we just use strings? H pointed out it's the OAC schema, there may be a reason. J said likely for speed in the DB. K suggested we services view in the API that returns a source that is human readable. H opened issue [#29](https://github.com/tarxiv/tarxiv/issues/29)
+
+[K] asked if it would be part of the plan to include non optical data e.g. Swift. H said yes, when scaling up. We should talk about Fabian and astrocolibri folks when designing the scale up to see what we want to add. 
+
+[J] said can start looking at front-end. 
+
+### :dodo: To Do
+
 
 ---
 
@@ -26,11 +61,11 @@
 ## 2025-04-23
 Kyle (K), Julien (J), Heloise (H)
 
-### Agenda
+### :notebook: Agenda
 * [PR15](https://github.com/tarxiv/tarxiv/pull/15)
 * Is OAC Schema good for everyone?
 
-### Minutes
+### :writing_hand: Minutes
 H: presented the OAC schema and [PR15](https://github.com/tarxiv/tarxiv/pull/15). 
 
 K: The object document (summarising the core data of the object such as ra, dec, metadata and _sources_) will be decoupled from the lightcurve document.
@@ -57,17 +92,17 @@ H: **New Agenda Point. Testing** not clear how works.
 J: explained that just running the file where the ``>>>`` tests are should work
 K: more expanded tests needed to test server interactions etc.. 
 
-### TODO 
+### :dodo: To Do 
 HKJ agreed on the followin TODO list:
-- [ ] K Update the TarXib_DB object to abide by the Schema
-- [ ] H send clear details of the schema
-- [ ] J create mapping ZTF to Tarxiv photometry doc 
-- [ ] K: decouple the collections 
+- [x] K Update the TarXib_DB object to abide by the Schema
+- [x] H send clear details of the schema
+- [x] J create mapping ZTF to Tarxiv photometry doc 
+- [x] K: decouple the collections 
 - [ ] J: email client alternative [Low Priority]
-- [ ] K: Refactor lightcurves.py to be OO so easier to expand [Low Priority right now]
+- [x] K: Refactor lightcurves.py to be OO so easier to expand [Low Priority right now]
 
 Added by H when writing notes;
-- [ ] Approve [PR15](https://github.com/tarxiv/tarxiv/pull/15) before K does refactoring. 
+- [x] Approve [PR15](https://github.com/tarxiv/tarxiv/pull/15) before K does refactoring. 
 
 H will poke at the end of the week and through next week. 
 
