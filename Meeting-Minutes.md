@@ -53,7 +53,8 @@ Kyle (K), Julien (J), Heloise (H)
 - [x] [H] Create Mailing List
 - [ ] [H] onboard Jack Leland next week and ask him to look at this
 - [ ] [H] Email J to introduce Jack to get him access to the dev server
-- [ ] [H] Open discussion on tarxiv org with definitions of major, minor, phi and how calculated
+- [x] [H] Open discussion on tarxiv org with definitions of major, minor, phi and how calculated
+   * See [Discussion here](https://github.com/tarxiv/tarxiv/discussions/30)
 ---
 
 
