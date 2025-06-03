@@ -32,9 +32,9 @@ Kyle (K), Julien (J), Heloise (H)
 **[J]** wants to create CI that includes a test database deployment but not familiar with Couchbase. K says couchbase is very GUI based but can look into it.
 
 **[K]** had some science questions:
-:question:  To J: does ZTF not give nondets? [J]: yes but only after detections come through. For cone search can use `withupperlimits`. See issue [#28](https://github.com/tarxiv/tarxiv/issues/28)
-:question:  To H: does ATLAS transient web server not provide FWHM? [H]: yes it does under the keys ``['lc']['major']`` also minor and phi. H to open a discussion on GH so we can talk about it
-:question:  To H: in the sherlock crossmatches, clarification on ``distance`` (that's distance between us and host, not between source and host) and ``catalogue_id`` which is where the name of the source in its home catalogue can be found, rather than some Sherlock internal ID
+- :question:  To J: does ZTF not give nondets? [J]: yes but only after detections come through. For cone search can use `withupperlimits`. See issue [#28](https://github.com/tarxiv/tarxiv/issues/28)
+- :question:  To H: does ATLAS transient web server not provide FWHM? [H]: yes it does under the keys ``['lc']['major']`` also minor and phi. H to open a discussion on GH so we can talk about it
+- :question:  To H: in the sherlock crossmatches, clarification on ``distance`` (that's distance between us and host, not between source and host) and ``catalogue_id`` which is where the name of the source in its home catalogue can be found, rather than some Sherlock internal ID
 
 **[H]** on comms - will start mailing list. Rest of comms can be centralised on GH. 
 
