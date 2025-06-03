@@ -48,7 +48,7 @@ Kyle (K), Julien (J), Heloise (H)
 
 ### :dodo: To Do 
 - [ ] [J] to fix issues with [PR #26](https://github.com/tarxiv/tarxiv/pull/26) - if not done in next couple days, review K's idea of a separate repo
-- [ ] [K] - write down that feedback on the wiki (or add the lad to the tarxiv org and ask him to do it)
+- [ ] [K]  Write down the science feedback on the wiki (or add the lad to the tarxiv org and ask him to do it)
 - [ ] [K] Look at couchbase doc to see if can set up mini DB from CL
 - [x] [H] Create Mailing List
 - [ ] [H] onboard Jack Leland next week and ask him to look at this
