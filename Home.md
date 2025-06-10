@@ -3,6 +3,8 @@
 - **Heloise Stevance**: PM, Science Lead, extra coding hands | :telescope: ATLAS 
 - **Kyle Hart**: DB Engineer, RSE | :telescope: ASSA-SN
 - **Julien Peloton**: Dev Ops, RSE | :telescope:  ZTF
+- **Jack Leland**: Dev Ops, RSE
+- **Fabian Schneider**: AstroColibri
  
 ## :dart: Our First Target - TarXiv 0.1
 
