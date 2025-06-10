@@ -1,3 +1,23 @@
+## 2025-06-17
+**[JP]**  Julien Peloton |
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance
+
+### :notebook: Agenda
+
+* Introductions
+* **[JL] Update** on email client research - what's the plan? - (Issue [#19](https://github.com/tarxiv/tarxiv/issues/19))
+* **[JP] Update** TNS Error 403 (Issue [#25](https://github.com/tarxiv/tarxiv/issues/25))
+* :sun_with_face: July Priorities:
+   - [JL] email client (+ start looking at front end if time?) 
+   - [HS] Start making science notebooks using the API (Second part of July)
+* Upcoming unavailabilities:
+   - [HS] away from now until mid july (EAS then Holiday) 
+
+
+----
+
 ## 2025-06-03
 
 ### :notebook: Agenda 
@@ -51,7 +71,7 @@ Kyle (K), Julien (J), Heloise (H)
 - [ ] [K]  Write down the science feedback on the wiki (or add the lad to the tarxiv org and ask him to do it)
 - [x] [K] Look at couchbase doc to see if can set up mini DB from CL
 - [x] [H] Create Mailing List
-- [ ] [H] onboard Jack Leland next week and ask him to look at email server
+- [x] [H] onboard Jack Leland next week and ask him to look at email server
 - [x] [H] Email J to introduce Jack to get him access to the dev server
 - [x] [H] Open discussion on tarxiv org with definitions of major, minor, phi and how calculated
    * See [Discussion here](https://github.com/tarxiv/tarxiv/discussions/30)
