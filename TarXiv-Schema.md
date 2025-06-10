@@ -53,7 +53,7 @@ In the OAC schema the lightcurve is found in the main document under the `photom
 Here we decouple the two but keep the same format so the photometry document will be
 
 ```
-{"AT2025XXX":{
+{"2025XXX":{
         "photometry": [{'time': 60783.11316345,
                         'magnitude': 18.683,
                         'e_magnitude': 0.173,
