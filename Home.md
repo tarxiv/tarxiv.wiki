@@ -18,7 +18,9 @@ It should:
 
 ---
 
-### Dev Notes: Accessing the Notebook example on the VM
+## Dev Notes
+
+### Accessing the Notebook example on the VM
 
 Julien opened the connection between the VM and the world for notebook - this means you can launch and try notebooks directly from the VM
 
@@ -30,4 +32,7 @@ Julien opened the connection between the VM and the world for notebook - this me
 ``jupyter-notebook --no-browser --port=PORT``
 
 3. Open the URL on your laptop browser: ``localhost:PORT``
+
+### Front End considerations
+2025-06: HFS Asked on astrocolibry/tarxiv slack if [SkyPortal](https://skyportal.io/) is something we should be looking into for front end. Unanimous reaction from Fabian, Julien and Kyle was no - it's too complex for what we need. Fabian made the sound remark to **build an API first** tool.  
 
