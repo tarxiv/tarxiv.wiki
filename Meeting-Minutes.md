@@ -9,6 +9,7 @@
 * Introductions
 * **[JL] Update** on email client research - what's the plan? - (Issue [#19](https://github.com/tarxiv/tarxiv/issues/19))
 * **[JP] Update** TNS Error 403 (Issue [#25](https://github.com/tarxiv/tarxiv/issues/25))
+* **[HS] Update** Tarxiv-notebook API tutorial created (see [Notebook repo](https://github.com/tarxiv/tarxiv-notebooks/blob/main/tarxiv_api.ipynb))
 * :sun_with_face: July Priorities:
    - [JL] email client (+ start looking at front end if time?) 
    - [HS] Start making science notebooks using the API (Second part of July)
