@@ -16,6 +16,101 @@
 * Upcoming unavailabilities:
    - [HS] away from now until mid july (EAS then Holiday) 
 
+### :white_check_mark: Agreed Actions Summary 
+- Option 1, the whole mail box, is the best option for us.  Jack will compare and contrast the options
+- Containerisation of services (but not data) should be done and done early. Email client (first), API, front end.
+- Give up on the TNS unit test for CI as they won't change their policy. (Closed Issue [#25](https://github.com/tarxiv/tarxiv/issues/25))
+
+### :dodo: To Do in the next month
+
+- [ ] [JP] Finish the unit tests - Issue [#21](https://github.com/tarxiv/tarxiv/issues/21)
+- [ ] [JL] Explore the mail client options and get a prototype working - Issue [#19](https://github.com/tarxiv/tarxiv/issues/19)
+- [ ] [KH] Complete Issue [#28](https://github.com/tarxiv/tarxiv/issues/28) and add extra features to contextual info 
+
+On back burner for now: Front end. 
+
+### :writing_hand: Complete Minutes
+
+#### Email client update
+[JL] There are three possibilities
+1. We can set up a whole mail box which is heavier duty to receive and send emails and have an interface to check the emails
+2. Just have a receiving library that receives emails and puts them in db
+=> both need a TNs confing on server that can be fiddly (but kyle said later we have the TNS config)
+3. Still use gmail but downgrade security but might not be able to do this. OAuth flow can be removed from dev account or something. 
+
+[KH] Problems on the gmail:
+1. Can no longer remove oauth flow
+2. Rate limiting is the biggest problem with gmail
+
+Prefers the mail box but the second option could be a workable minimum viable product as all we're doing is receiving email and reading with beautiful soup. 
+Although we will have a problem if the parser goes down and we don’t have the email inbox then we MISS things (with option 2).
+
+[JL] There are a few easy prepackaged options we can use with docker. 
+→ would be good to set up docker 
+
+[KH]→ why need docker for the emails?
+
+[JL] → it simplifies the installation and the maintenance of it. 
+
+[KH] → prefers to avoid docker. We can ask Julian for his thoughts? K prefers using docker only for testing. 
+
+[JL] strongly disagrees → docker is maintainable and scalable. Get onboard docker as soon as possible. 
+
+[HS] → ask Julien’s thoughts on getting on docker asap and how he keeps fink together and scalable. 
+
+[HS] → back to JLs points on mail boxes: so There are a few options open source mail boxes?
+
+[KH] → so long as not rate limited that’s good
+
+[JL] → will compare and contrast options
+
+:white_check_mark: **[AGREED ACTION]: Option 1, the whole mail box, is the best option for us.  Jack will compare and contrast the options**
+
+#### TNS 403 error update
+[JP arrives]
+
+[JP] - TNS blocks everything from GH because afraid of bots and they will not change this. We can just not do the TNS test on GH. 
+
+[HS] - brings up the docker thing, starts explaining then passes to JL
+
+[JL] - docker is industry standard for this kinda stuff so if we start dockerizing asap it makes scaling much easier in the future
+
+[JP] - agrees, **mentioned kubernetes -- k8s**
+
+[KH] - no reason for us to horizontally scale the database. Docker adds a layer between the data and the server. 
+
+[HS] - we will want to scale eventually (LSST, LS4, other surveys like BlackGem GOTO, non optical data) so worth considering. 
+
+[HS] - asks Julien about Fink experience on scaling. 
+
+[JP] - there’s two important things: **scaling and maintaining**:
+
+In Fink they started with no conterisation. Then started adding it to the pipeline.
+There is a difference between a service which is contenerised which is easy to maintain and easy to test with continuous integration
+The data is NOT contanerised. 
+
+[JL] - contenarise the services but not the data is good
+
+[KH] - thumbs up 
+
+:white_check_mark: **[AGREED ACTION] - Containerisation of services (but not data) early. Email client (first), API, front end.** 
+
+[HS]: what gonna be working on next?
+
+[KH]: adding other field for the additional metadata, including non detections from ZTF, then will do the first bulk TNS pull - after than can start throwing together notebooks
+
+[JP]: will keep writing tests an documentation 
+
+[HS]: Away but will get back in touch with JL as soon as holiday finished mid-july. 
+
+Note: If we have an MVP then Julien can negotiate bigger sources. 
+[KH]: compute resources - we’ll need loads of cores but not a lot of terabytes. 
+
+一
+At some point [HS] reported on the jupyter notebooks
+
+
+
 
 ----
 
