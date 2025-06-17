@@ -25,7 +25,7 @@
 
 - [ ] [JP] Finish the unit tests - Issue [#21](https://github.com/tarxiv/tarxiv/issues/21)
 - [ ] [JL] Explore the mail client options and get a prototype working - Issue [#19](https://github.com/tarxiv/tarxiv/issues/19)
-- [ ] [KH] Complete Issue [#28](https://github.com/tarxiv/tarxiv/issues/28) and add extra features to contextual info 
+- [ ] [KH] Complete Issue [#28](https://github.com/tarxiv/tarxiv/issues/28) and add extra features to contextual info, and start big TNS import
 
 On back burner for now: Front end. 
 
