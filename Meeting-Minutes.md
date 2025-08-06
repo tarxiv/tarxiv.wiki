@@ -2,9 +2,23 @@
 
 ### :notebook: Agenda
 * the email client (Kyle and Jack, have you managed to coordinate to let Jack into the gmail account yet? Let me know how I can facilitate)
+
 * where we're at on creating the view /Kyle's suggestion/see [Issue #29](https://github.com/tarxiv/tarxiv/issues/29)
 * what more tests we need/want. 
 * just plan our rest of the summer
+
+###
+* Jack added to 2fA 
+* Kyle mention the rate limiting but jack says IMAP might not have rate limit. HFS: TNS won't be my main source of transients anyway to email won't be a big deal in future. For now could also use a 1 day digest
+* Kyle update: added a bunch of docker to everything. Added docker for the ELK stack. He's writing a pipeline dashboard (pipeline ingest) and also an API dash with metrics on who's querying what from where.  
+* Running the docker compose version of ELK stack is a pain in the ass so Kyle has it set up directly on the server that Julien has got in saclay. Right now the docker stuff is for CI and us but our stuff is running on the hardware. 
+* Kyle reran the bulk pull of TNS might need one more pull to get the whole thing. 
+* live ingest will run again soon (there is one bug Kyle is tracking) 
+* "PullActive" cron job something to run daily to get LC every day for 60 days (can change number and get less regular check ups later). 
+=> Cron job not yet installed on machine because of one last bug to fix. Will install when that works. 
+
+* Julien: need to move the data (couchbase etc) to the mounted volume (200BG) not the local volume (much smaller and just for code essentially)
+* Kyle says its easy: can move to /data and use symbolic links to make sure everything works. 
 
 
 ## 2025-06-17
