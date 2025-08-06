@@ -1,16 +1,22 @@
 ## 2025-08-06
+**[JP]**  Julien Peloton |
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance
 
 ### :notebook: Agenda
-* the email client (Kyle and Jack, have you managed to coordinate to let Jack into the gmail account yet? Let me know how I can facilitate)
+* **[JL]** Jack Update on email client
+* **[KH]** Status update [Issue #29](https://github.com/tarxiv/tarxiv/issues/29)
+* Other updates
 
-* where we're at on creating the view /Kyle's suggestion/see [Issue #29](https://github.com/tarxiv/tarxiv/issues/29)
-* what more tests we need/want. 
-* just plan our rest of the summer
+### Minutes
+* [KH] added [JL] to 2fA
+* [KH] mention the rate limiting as potential problem wit Gmail but [JL] says IMAP might not have rate limit. 
+* [HFS] points out TNS won't be my main source of transients anyway to email won't be a big deal in future. 
+* [JP] suggests for now could also use a 1 day digest
 
-###
-* Jack added to 2fA 
-* Kyle mention the rate limiting but jack says IMAP might not have rate limit. HFS: TNS won't be my main source of transients anyway to email won't be a big deal in future. For now could also use a 1 day digest
-* Kyle update: added a bunch of docker to everything. Added docker for the ELK stack. He's writing a pipeline dashboard (pipeline ingest) and also an API dash with metrics on who's querying what from where.  
+* [KH] update: 
+added a bunch of docker to everything. Added docker for the ELK stack. He's writing a pipeline dashboard (pipeline ingest) and also an API dash with metrics on who's querying what from where.  
 * Running the docker compose version of ELK stack is a pain in the ass so Kyle has it set up directly on the server that Julien has got in saclay. Right now the docker stuff is for CI and us but our stuff is running on the hardware. 
 * Kyle reran the bulk pull of TNS might need one more pull to get the whole thing. 
 * live ingest will run again soon (there is one bug Kyle is tracking) 
@@ -19,7 +25,19 @@
 
 * Julien: need to move the data (couchbase etc) to the mounted volume (200BG) not the local volume (much smaller and just for code essentially)
 * Kyle says its easy: can move to /data and use symbolic links to make sure everything works. 
+* where we're at on creating the view /Kyle's suggestion/see [Issue #29](https://github.com/tarxiv/tarxiv/issues/29)
+=> kyle to check but thinks he fixed that. 
 
+* front end: Jack to look at. Julien recommends DASH. will send jack examples. 
+
+### :white_check_mark: Agreed Actions Summary
+- Will go for the IMAP solution JL found for Gmail
+- If rate limiting an issue, use 1-day digests for TNS (HFS can show JL how to set that up) 
+- KH to move the couchbase data to `/data` and symlink the new location so that we use the mounted volume 
+- JP to send KH invite for Saclay visit
+- KH to email HFS dates of travel to paris
+- JL and HFS to talk to OxRSE and Schmidt to get him to Institut pascal (contact fabian if get green light)
+- JP to send JL examples of DASH for a starter front end
 
 ## 2025-06-17
 **[JP]**  Julien Peloton |
