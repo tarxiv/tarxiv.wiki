@@ -1,3 +1,12 @@
+## 2025-08-06
+
+### :notebook: Agenda
+* the email client (Kyle and Jack, have you managed to coordinate to let Jack into the gmail account yet? Let me know how I can facilitate)
+* where we're at on creating the view /Kyle's suggestion/see [Issue #29](https://github.com/tarxiv/tarxiv/issues/29)
+* what more tests we need/want. 
+* just plan our rest of the summer
+
+
 ## 2025-06-17
 **[JP]**  Julien Peloton |
 **[JL]** Jack Leland |
