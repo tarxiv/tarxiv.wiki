@@ -5,12 +5,13 @@
 **[HS]** Heloise Stevance
 
 ### :notebook: Agenda
-* **[JL]** Jack Update on TarXiv front end
-* **[JL]** update on the integration tests and dev end
+* **[JL]** Update on TarXiv front end
+* **[JL]** Update on the integration tests and dev end
 * **[KH]** Update on Hopskotch (it works! anything else?)
 * **[HS]** Idea to bring on LSST alerts without overwhelming TarXiv + linking to lasair VRA 
 * **[HS]** [related] upcoming meeting (thursday) with other transient teams to coordinate
 * **[HS]** [related] Trying to get cash to bring kyle over
+* **[ALL]** Look at issues and decide what to action and what to park for now.
 
 
 
