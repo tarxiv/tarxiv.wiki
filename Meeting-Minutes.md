@@ -1,3 +1,21 @@
+## 2025-11-24
+**[JP]**  Julien Peloton |
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance
+
+### :notebook: Agenda
+* **[JL]** Jack Update on TarXiv front end
+* **[JL]** update on the integration tests and dev end
+* **[KH]** Update on Hopskotch (it works! anything else?)
+* **[HS]** Idea to bring on LSST alerts without overwhelming TarXiv + linking to lasair VRA 
+* **[HS]** [related] upcoming meeting (thursday) with other transient teams to coordinate
+* **[HS]** [related] Trying to get cash to bring kyle over
+
+
+
+
+
 ## 2025-08-06
 **[JP]**  Julien Peloton |
 **[JL]** Jack Leland |
@@ -10,12 +28,12 @@
 * Other updates
 
 ### :white_check_mark: Agreed Actions Summary
-- [ ] Will go for the IMAP solution JL found for Gmail. If rate limiting an issue, use 1-day digests for TNS (HFS can show JL how to set that up) 
-- [ ] KH to move the couchbase data to `/data` and symlink the new location so that we use the mounted volume 
-- [ ] JP to send KH invite for Saclay visit
-- [ ] KH to email HFS dates of travel to paris
-- [ ] JL and HFS to talk to OxRSE and Schmidt to get him to Institut pascal (contact fabian if get green light)
-- [ ] JP to send JL examples of DASH for a starter front end
+- [x] Will go for the IMAP solution JL found for Gmail. If rate limiting an issue, use 1-day digests for TNS (HFS can show JL how to set that up) 
+- [x] KH to move the couchbase data to `/data` and symlink the new location so that we use the mounted volume 
+- [x] JP to send KH invite for Saclay visit
+- [x] KH to email HFS dates of travel to paris
+- [x] JL and HFS to talk to OxRSE and Schmidt to get him to Institut pascal (contact fabian if get green light)
+- [x] JP to send JL examples of DASH for a starter front end
 
 ### Complete Minutes
 * [KH] added [JL] to 2fA
