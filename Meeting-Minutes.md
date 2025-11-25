@@ -5,9 +5,9 @@
 **[HS]** Heloise Stevance
 
 ### :notebook: Agenda
-* **[JL]** Update on TarXiv front end
-* **[JL]** Update on the integration tests and dev end
-* **[KH]** Update on Hopskotch (it works! anything else?)
+* **[JL]** Update on TarXiv front end [[PR#45](https://github.com/tarxiv/tarxiv/pull/45)]
+* **[JL]** Update on the integration tests and dev end [[PR#43](https://github.com/tarxiv/tarxiv/pull/43)]
+* **[KH]** Update on Hopskotch [[PR#46](https://github.com/tarxiv/tarxiv/pull/46)](it works! anything else?)
 * **[HS]** Idea to bring on LSST alerts without overwhelming TarXiv + linking to lasair VRA 
 * **[HS]** [related] upcoming meeting (thursday) with other transient teams to coordinate
 * **[HS]** [related] Trying to get cash to bring kyle over
