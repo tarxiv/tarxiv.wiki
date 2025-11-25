@@ -13,8 +13,35 @@
 * **[HS]** [related] Trying to get cash to bring kyle over
 * **[ALL]** Look at issues and decide what to action and what to park for now.
 
+### :white_check_mark: Agreed Actions Summary
+:crab: 
+- [x] [HS] Send JL source for code of nice sky maps
+- [x] [HS] get in touch with Ken Smith to respond to KH query about ATLAS duplicate photometry
+- [ ] [HS] to report on meeting with the meta-broker and marshall teams. 
+- [ ] [JL] Redeploy TarXiv
 
+:penguin: 
+- [ ] [KH] Help jack with the cone search optimisation
 
+:snail: 
+- [ ] [JP] Back up strategy for TarXiv?
+
+### Complete Minutes
+* [JL] Front end first draft complete but the cone search is not optimised and the plotting for the cone search result could be more visually intuitive. [KH] said he can help optimise cone search. [HS] said she can provide some code for skymap.
+* [JL] integration test done. The image is publicly available and everyone in the meeting agreed there was no objection with that.  
+* [KH] hopscotch kafka stream works. When we get a new object it sends out the whole object meta. When  we do our daily pulls, update will be sent for only the sub-fields that are update or new (e,g. New ztf or atlas name). Pipeline not working right now because some stuff broken but [KH] to fix it and send it running again.
+* [KH] anomaly in TNS between discovery date and report date (sometimes there is an early, spurious or not, discovery and so the name in TNS can be a few years older than the recent report). Keeping the OG year and name for the identification and [KH] has added a field so can record the new name if there is one
+* [KH] - bug report on atlas [I#48](https://github.com/tarxiv/tarxiv/issues/48). [HS] to ask Ken Smith. What’s dup, why are there different dets. Need to be able to tell kyle which ones to use. 
+* [JL] - question on front end to [JP]: should we base everything on rest api? JP: Yes, so user knows what behaviour to expect from the API (if more stuff doable on front end people will ask why not doable programatically)
+* [HS] Reported on conversation with Stephen Smartt: getting the ATLAS stream pre-TNS possible but getting sub 5 sigma threshold alerts not possible in short/medium term because we simply don't calculate it. 
+* [HS] Proposed discussing how we can start ingesting LSST data. Maybe can use bots (VRAs) being made for Lasair to pre-filter stream and then think how TarXiv can be intermediary between data brokers and Marshalls. Meeting on Thursday with ESO marshals and meta-broker team. [HS] to report on this discussion to see where TarXiv fits in. 
+* [JP] keen to stick to TNS for now because the alerts are currently very poor quality.
+* [KH] By February they want to ingest form hopscotch, parse the alert and use it to feed the queue of their telescope and automatically trigger spectroscopic follow-up. (re-marshalling and having TarXiv as a staging step). [KH[ suggests splitting the db so we have TarXiv and staged alerts. 
+* [KH] mentioned how his ambition is to do cross-matching of subthreshold alerts and leverage astro Sparks. [HS] mentioned that this cross-matching is the ambition of other teams and we need to make sure we don't duplicate efforts. 
+* [HS] asked again about scaling compute in the era of LSST. [JP] said it's defo not a problem. Maybe worth having clones of the front end in other parts of the world to avoid latency. [KH] can host one from Taiwan. 
+* [JP] Expanded our instance in the Saclay cloud (64Gb of RAM now!). [JL] to re-deploy
+* [JL] will do JSON data dump asap
+* [JP] will think about proper back up strategy over the Xmas period. 
 
 
 ## 2025-08-06
