@@ -1,3 +1,18 @@
+## 2025-12-16
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance
+
+Excuses: **[JP]**  Julien Peloton 
+
+### :notebook: Agenda
+* **[JL]** Update on TarXiv front end [[PR#49](https://github.com/tarxiv/tarxiv/issues/49)]
+* **[KH]** Any updates
+* **[HS]** Answer KH question about numbers 
+* **[HS]** Report on Lasair stream with VRAs and implications for feedaing a "staging" database
+
+
+
 ## 2025-11-24
 **[JP]**  Julien Peloton |
 **[JL]** Jack Leland |
@@ -17,8 +32,8 @@
 :crab: 
 - [x] [HS] Send JL source for code of nice sky maps
 - [x] [HS] get in touch with Ken Smith to respond to KH query about ATLAS duplicate photometry
-- [ ] [HS] to report on meeting with the meta-broker and marshall teams. 
-- [ ] [JL] Redeploy TarXiv
+- [x] [HS] to report on meeting with the meta-broker and marshall teams. 
+- [x] [JL] Redeploy TarXiv
 
 :penguin: 
 - [ ] [KH] Help jack with the cone search optimisation
