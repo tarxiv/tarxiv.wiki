@@ -9,7 +9,65 @@ Excuses: **[JP]**  Julien Peloton
 * **[JL]** Update on TarXiv front end [[PR#49](https://github.com/tarxiv/tarxiv/issues/49)]
 * **[KH]** Any updates
 * **[HS]** Answer KH question about numbers 
-* **[HS]** Report on Lasair stream with VRAs and implications for feedaing a "staging" database
+* **[HS]** Report on Lasair stream with VRAs and implications for feeding a "staging" database
+
+### :white_check_mark: Agreed Actions Summary
+:crab: 
+- [ ] [JL] **Cron job once a week on the second location. Data dump once a day in saclay.**
+- [ ] [JL] Get on with Auth (his favourite approach) and a relational database (e.g. postgres)
+- [x] [HS] Make Tarxiv filter in Lasair with not variable stars or bright stars
+- [ ] [KH] scale up the cross-matching to hold 5 days of LSST not one (should already work at scale with Lasair filter)
+
+
+:penguin: 
+- [ ] [HS] When Lasair public send KH the snippet of code to listen to tarxiv filter in Lasair
+- [ ] [KH] Help jack with the cone search optimisation
+
+:snail: 
+- [ ] [JP] Back up strategy for TarXiv?
+
+
+### Complete Minutes
+* [JL] update on auth system + maybe need relational database
+* [KH] can use OAuth and google sing up 
+* [JL] what about open source
+* [HS] yeah we can relax the OS requirement for this because easier and they won’t charge us for this
+* [JL] we still need relations
+* [KH] we can use couchbase for this (explains to Jack a bunch of technical stuff).
+* [JL] what about foreign keys?
+* [KH] not sure
+* [JL] [HS] [KH] → yeah postgres is fine
+
+* [JL] Data Dump update:  data dump done only took 10 minutes 
+* [HS] where is data
+* [JL] in `data/..` something or other on same machine
+* [KH] [HS] ask if can put it in second location
+* [JL] has server he can put it on. **Cron job once a week on the second location. Data dump once a day in saclay.**
+
+* [KH] Made the meta broker!
+
+Kafka stream into giant spark dataframe that keeps 24 hours of stream in there. 
+
+Join the spark dataframe on itself to do the matching: "For each row, give me all the rows that are within X arcseconds"
+And it runs in batches so everything comes in the last say 1 second batch will cross match to the last 24h!
+
+Matches get spit out into a second kafka stream.
+**When get a new cross survey hit we sent a new hopscotch alert**
+
+Scale test: 
+* 2 million per survey for 3 surveys → 6 million 
+* 60 thousand matches between 2
+* 10k matches between 3
+
+**RUNS IN SECONDS (Caveat: 128  cores 256GB RAM)** 
+
+Can keep like a week worth of detections!
+
+* [KH] can provide stuff in hawaii because he’s got a server that’s doing anything
+
+* [HS] can make filter for kyle remove the BS VS and AGN: Make a little snippet of code to listen to it? 
+* [KH] Can help to create streaming for ATLAS if we don't have human resources.
+* [KH] Chris can fund one international travel for Kyle to come over to Oxford for the spring
 
 
 
