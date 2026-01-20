@@ -1,3 +1,60 @@
+## 2026-01-20
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance | 
+**[JP]** Julien Peloton |
+**[JB]** James Briandt |
+
+### :notebook: Agenda
+* **[JL]** Intro James + update auth
+* **[KH]** Updates mag rate
+* **[HS]** Update Lasair LSST
+* **[JP]** Update back up strategy
+
+### :white_check_mark: Agreed Actions Summary
+- [ ] **[JP]** send ORCID oauth stuff to Jack
+- [ ] **[JL]** Add ORCID to our auth process
+- [ ] **[HS]** tell JL when tarxiv.com confirmed online
+- [ ] **[JL]** add engin-X to docker 
+- [ ] **[JB]** Fix MJDs
+- [ ] **[JB]** Add dark mode to website
+- [ ] **[JL]|[JB]** Do another data dump
+
+
+
+### Minutes
+* [JL] basic auths stuff working
+* [JP] authentication with ORCID is an option that could make our life easier because they handle the Auth + most researchers also have ORCID, that will avoid a large portion of bots and it will mean that people have their affiliations already in there correctly. It's an oauth flow so nothing new. JP to send stuff to Jack to sort this out
+* [JL]  made tables to store user info and tags relationships
+* [JB] has nearly moved flask API to FAST API
+* [KH] no need to do that + there is a lot of his processes tangled in the API and made fast 
+* [HS] Why had we considered a move to FAST API
+* [JL] It's faster and for scaling up purposes
+* [KH] Flask API should be fast enough
+* [All] Move to FAST API no longer on
+
+* [KH]  mag rates broken and need to be fixed
+* [HS] are we stil lingesting TNS
+* [KH] Yes 
+
+* [KH] Request for Jack - can MJDs be formatted on plots to show days as integer part (not 61.0599k)
+* [KH] can we put front end on a public port so can send to colleagues
+* [JL] can make port 8050 public?
+* [JP] move to other port please (port chosen, not written here)
+* [JP] We should get a domain name
+* [HS] Bought domain name [tarxiv.com](http://tarxiv.com/). Will take 48h to process
+* [JP] we need to deploy engin-x through docker but no time right now
+* [HS] maybe Jack can take it on
+* [JL] agrees and [JP] offers to assist 
+* [KH] Can we have dark mode on the website.
+* [HS] What about back up strategy?
+* [JP] No time to think about it
+* [JL] Are the data dumps not enough for now since if fails we just need to spin up the docker images and mount the data
+* [JP] yes probably actually
+* [JL] Should probably try it at some point
+* [JP] agrees
+* [ALL] next meeting February 19th 9.30 UK time
+
 ## 2025-12-16
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
@@ -14,9 +71,9 @@ Excuses: **[JP]**  Julien Peloton
 ### :white_check_mark: Agreed Actions Summary
 :crab: 
 - [ ] [JL] **Cron job once a week on the second location. Data dump once a day in saclay.**
-- [ ] [JL] Get on with Auth (his favourite approach) and a relational database (e.g. postgres)
+- [x] [JL] Get on with Auth (his favourite approach) and a relational database (e.g. postgres)
 - [x] [HS] Make Tarxiv filter in Lasair with not variable stars or bright stars
-- [ ] [KH] scale up the cross-matching to hold 5 days of LSST not one (should already work at scale with Lasair filter)
+- [x] [KH] scale up the cross-matching to hold 5 days of LSST not one (should already work at scale with Lasair filter)
 
 
 :penguin: 
@@ -24,7 +81,7 @@ Excuses: **[JP]**  Julien Peloton
 - [ ] [KH] Help jack with the cone search optimisation
 
 :snail: 
-- [ ] [JP] Back up strategy for TarXiv?
+- [x] [JP] Back up strategy for TarXiv?
 
 
 ### Complete Minutes
