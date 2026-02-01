@@ -1,3 +1,33 @@
+## 2026-01-29
+**[JL]** Jack Leland (note taker) |
+**[HS]** Heloise Stevance (note editor) | 
+**[JB]** James Briandt |
+
+### Updates: 
+* [Heloise] Lasair-LSST pipes are borken on rubin and Lasair side but coming together. Will be delivering the TarXiv filter through Lasair next week
+* [James] Dark mode implemented 
+* [James] Archive-like styling implemented. Some tinkering/polishing left to do
+* [James] Progress made on api-dashboard coupling. Split across branches
+* [Jack] Switched from Supabase + Auth -> Postgres + ORCID OAuth. Blocked by no redirect-URI with SSL certificate
+* [Jack] Boilerplate nginx + lets encrypt implemented. Initial testing did not work
+
+
+### Actions
+- [ ] [Jack] Finish nginx implementation
+- [ ] [Jack] Start testing orcid integration
+- [ ] [Jack] Talk to Kyle about shenanigans with Flask + WSGI
+- [ ] [James] Finish polishing frontend styling
+- [ ] [James] Merge across coupling changes
+- [ ] [James] Finish PRs for python versions + dark mode
+- [ ] [James] Have a stab at Aladin widget (if “trivial")
+- [ ] [Heloise] Deliver the TarXiv filter through Lasair
+
+
+### Long term wants: 
+* Bibtex button - generate_reference_list
+* Aladin integration
+
+
 ## 2026-01-20
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
