@@ -1,3 +1,52 @@
+## 2026-02-17
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance | 
+**[JB]** James Briandt |
+
+## Agreed Actions
+- [ ] **[JL]** keep on working on the ORCID stuff
+- [ ] **[JB]** Merge front end dev branch to main + keep working on front end. 
+- [ ] **[HS]** Send kyle example of schema
+- [ ] **[HS+KH]** Write Abstract for EAS
+
+
+## Minutes
+* Update [JL]: 
+  - Looking at orcid - need to register on their website. 
+  - One thing needed is a secure http return URI. 
+  - That needed the enginx, which he’s worked on and gotten working. 
+  - Dashboard and API working well
+  - In the end the enginx docker worked well
+  - Will keep on working on the ORCID stuff
+
+* Update [JB]: 
+  - Website front end improved and nearly ready to be merged in!
+  - Website now connected to API
+  - Dark mode!
+  - Aladdin added
+  - Added a token to all the front end requests so the data is safe
+
+* Update [KH]:
+  - Fixed the mag rates
+  - Need to run bulk request to fix the old ones but the new ones are all right
+  - JP gave kyle the tools to grab ZTF stream. 
+  - Needs stream from LSST - at least an example of the formatting of the data
+  - KH can do giant crossmatching by use a giant server that other people aren’t currently using but eventually that server will go away.      JP can’t give him anything as big as what he has.
+  - Trying to talk with JP to port that infra to CNRS. 
+  - Will be in europe for all of june! Will be at EAS in early july. Could present at EAS
+  - Wants to present at EAS and will put in an abstract submission. **HS to help**
+
+
+- [KH]: What about the open supernova catalogue issue?
+- [HS]: will want to add existing catalogues with science grade data but want to have a tool on the front page to make it very easy to get the citations for all the relevant data sources 
+
+
+- [JL] if the domain is what needs to be used by users - is it fine to break or should we have a mini dev instance to test on?
+- [KH] would be nice but we’re all busy and we all know it’ll break. 
+
+
+
 ## 2026-01-29
 **[JL]** Jack Leland (note taker) |
 **[HS]** Heloise Stevance (note editor) | 
@@ -13,14 +62,14 @@
 
 
 ### Actions
-- [ ] [Jack] Finish nginx implementation
-- [ ] [Jack] Start testing orcid integration
-- [ ] [Jack] Talk to Kyle about shenanigans with Flask + WSGI
-- [ ] [James] Finish polishing frontend styling
-- [ ] [James] Merge across coupling changes
-- [ ] [James] Finish PRs for python versions + dark mode
-- [ ] [James] Have a stab at Aladin widget (if “trivial")
-- [ ] [Heloise] Deliver the TarXiv filter through Lasair
+- [x] [Jack] Finish nginx implementation
+- [x] [Jack] Start testing orcid integration
+- [x] [Jack] Talk to Kyle about shenanigans with Flask + WSGI
+- [x] [James] Finish polishing frontend styling
+- [x] [James] Merge across coupling changes
+- [x] [James] Finish PRs for python versions + dark mode
+- [x] [James] Have a stab at Aladin widget (if “trivial")
+- [x] [Heloise] Deliver the TarXiv filter through Lasair
 
 
 ### Long term wants: 
@@ -42,12 +91,12 @@
 * **[JP]** Update back up strategy
 
 ### :white_check_mark: Agreed Actions Summary
-- [ ] **[JP]** send ORCID oauth stuff to Jack
+- [x] **[JP]** send ORCID oauth stuff to Jack
 - [ ] **[JL]** Add ORCID to our auth process
-- [ ] **[HS]** tell JL when tarxiv.com confirmed online
-- [ ] **[JL]** add engin-X to docker 
-- [ ] **[JB]** Fix MJDs
-- [ ] **[JB]** Add dark mode to website
+- [x] **[HS]** tell JL when tarxiv.com confirmed online
+- [x] **[JL]** add engin-X to docker 
+- [x] **[JB]** Fix MJDs
+- [x] **[JB]** Add dark mode to website
 - [ ] **[JL]|[JB]** Do another data dump
 
 
