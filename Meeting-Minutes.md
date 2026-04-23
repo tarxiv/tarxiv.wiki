@@ -23,6 +23,7 @@
   - Jack working on other projects. Mostly focused on supporting James B
 
 * Update [KH]:
+  - EAD abstract accepted for a flash talk and e-poster
   - Helped [JB], [JL] with font-end issues 
   - Worked on deployment of the cross-matching service! There is a hopscotch stream for cross-match alerts. 
   - SCAT: wants to use our steam to trigger [SCAT](https://arxiv.org/abs/2210.09322) 
