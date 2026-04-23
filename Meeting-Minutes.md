@@ -1,3 +1,44 @@
+## 2026-04-22
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance | 
+**[JB]** James Briandt |
+
+## Agreed Actions
+- [ ] **[JB]** and **[JL]** to merge in the last PRs
+- [ ] **[HS]** to talk to ATLAS leadership about the TarXiv stream and what data source they will allow us to use. 
+- [ ] **[HS]** Ask Ken Smith about how to best query Rubin data 
+- [ ] **[KH]** Look into how to query Fink for the Rubin data. (will use the easiest way to grab the data)
+
+## Minutes
+
+### Reporting
+* Update [JB] (his last meeting with us):
+  - Passed on his updates to [JL] at the end of March.
+  - ORCID Auth works on tarxiv
+  - Added better tabular display of the meta data
+  - Started working on API changes but PR is not well tested and not mature as of yet. Passed to [JL]
+
+* Update [JL]:
+  - Jack working on other projects. Mostly focused on supporting James B
+
+* Update [KH]:
+  - Helped [JB], [JL] with font-end issues 
+  - Worked on deployment of the cross-matching service! There is a hopscotch stream for cross-match alerts. 
+  - SCAT: wants to use our steam to trigger [SCAT](https://arxiv.org/abs/2210.09322) 
+  - [HS] needs to talk to ATLAS leadership about the Tarxiv stream (Can we use the ATLAS data from prod or do they not want to in which case we would have to move to the ATLAS forced photometry)
+  - Future plans  regarding ASASSN - will deploy broker for ASASSN mostly beneficial for Tarxiv - will ingest low sigma detection. Use separate host galaxy crossmatching called PROBST (like sherlock or mangrove)
+  - Other data sources:  GOTO stuff doesn’t work right now - getting the lightcurve returns a server error. 
+  - [HS] to introduce Kyle to Dan to work this out.  
+  - Will be super available in May, then in Kyle with be at broker’s meeting in June and go to EAS in July 
+
+* Update [HS]:
+  - Added Issue regarding ingesting the Rubin data. The slight problem is with API rates but maybe can be circumveted using clever queries. [HS] to ask ken if can query Lasair to get lightcurve for a diaObjectId (need relation between diaObjectId and diaSourceId no? So if have tns name can find diaObejctId and then the lightcurve?)
+  - [KH] says that he will use the simplest way to query the data anyway. 
+  - Provided link to the [Lasair API documentation](https://github.com/LasairVRAs/lasair_user_tutorials/blob/main/API_recipes.ipynb) 
+
+
+
 ## 2026-02-17
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
@@ -5,10 +46,10 @@
 **[JB]** James Briandt |
 
 ## Agreed Actions
-- [ ] **[JL]** keep on working on the ORCID stuff
-- [ ] **[JB]** Merge front end dev branch to main + keep working on front end. 
-- [ ] **[HS]** Send kyle example of schema
-- [ ] **[HS+KH]** Write Abstract for EAS
+- [x] **[JL]** keep on working on the ORCID stuff
+- [x] **[JB]** Merge front end dev branch to main + keep working on front end. 
+- [x] **[HS]** Send kyle example of schema
+- [x] **[HS+KH]** Write Abstract for EAS
 
 
 ## Minutes
