@@ -1,14 +1,53 @@
-## 2026-04-22
+# 026-06-05
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance | 
+
+## Agreed Actions
+- [ ] [KH] Push the new TarXiv schema and API mods to main 
+- [ ] [JL] ensure all works with new schema
+- [ ] [KH/JL] Disconnect ATLAS data from TarXiv front page and API 
+- [ ] [JL] TarXiv back up regularly (once a week). 
+- [ ] [JL] Make team admins able to remove people from Teams
+- [ ] [JL] to make small tweaks to front end:
+    * move the cards for the Aladin widget next to the table of metadata
+    * move the tags card next to citation card
+    * add RA DEC (HH:MM:SS,xx degree:seconds:arcsec,xx) to top of the page
+    * Make cone search bar a space separated bar  (same format)
+
+## Minutes
+* Kyle: 
+   - Created a new schema system for the meta data. **Lightcurves remain the same**
+   - Added new TarXiv IDs, which are used as index instead of the 20XXabcde. This is based on a similar system as ASASSN. This is important if  we end up having, as we hope, pre-TNS candidates. 
+   - Added field for what source prompted us to ingest this object into TarXiv
+   - If  a field doesn’t exist E.g. redshift it doesn’t say Nill , the field just isn’t there. 
+   - need to alter the API so it is compatible with it.
+   - [JL] has linked up the new schema to his dev env.
+   - Summary of Changes from kyle (done and to-do):
+      1. Data sources module (already changed). How stuff is pull from telescopes and put in schema
+      2. Pipeline: packaging the data from the different sources into lightcruev and meta json data. Meta is what changes. Mostly done. 
+      3. API that retrieves data from couchbase needs to be tweaked: he has to change something on his end so if user searches for TNS name it will still work but the search is for tarxiv internal names. 
+ 
+* Jack:
+   - New webpage with citations box, tags and teams, 
+   - Can’t yet kick people out of team if you own it → TO DO 
+   - Can search for users and add them to your team. 
+   - Back ups? Data management plan from julien has not manifested. 
+   - [HFS] I thought there was a back up running every week or every month? Jack will focus on that first (after doing changes to the UI like moving the aladin card to being next to the metadata) and then maybe hit back log later. 
+
+
+
+# 2026-04-22
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
 **[HS]** Heloise Stevance | 
 **[JB]** James Briandt |
 
 ## Agreed Actions
-- [ ] **[JB]** and **[JL]** to merge in the last PRs
-- [ ] **[HS]** to talk to ATLAS leadership about the TarXiv stream and what data source they will allow us to use. 
-- [ ] **[HS]** Ask Ken Smith about how to best query Rubin data 
-- [ ] **[KH]** Look into how to query Fink for the Rubin data. (will use the easiest way to grab the data)
+- [x] **[JB]** and **[JL]** to merge in the last PRs
+- [x] **[HS]** to talk to ATLAS leadership about the TarXiv stream and what data source they will allow us to use. 
+- [x] **[HS]** Ask Ken Smith about how to best query Rubin data 
+- [x] **[KH]** Look into how to query Fink for the Rubin data. (will use the easiest way to grab the data)
 
 ## Minutes
 
@@ -40,7 +79,7 @@
 
 
 
-## 2026-02-17
+# 2026-02-17
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
 **[HS]** Heloise Stevance | 
@@ -89,7 +128,7 @@
 
 
 
-## 2026-01-29
+# 2026-01-29
 **[JL]** Jack Leland (note taker) |
 **[HS]** Heloise Stevance (note editor) | 
 **[JB]** James Briandt |
@@ -119,7 +158,7 @@
 * Aladin integration
 
 
-## 2026-01-20
+# 2026-01-20
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
 **[HS]** Heloise Stevance | 
@@ -176,7 +215,7 @@
 * [JP] agrees
 * [ALL] next meeting February 19th 9.30 UK time
 
-## 2025-12-16
+# 2025-12-16
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
 **[HS]** Heloise Stevance
@@ -249,7 +288,7 @@ Can keep like a week worth of detections!
 
 
 
-## 2025-11-24
+# 2025-11-24
 **[JP]**  Julien Peloton |
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
@@ -295,7 +334,7 @@ Can keep like a week worth of detections!
 * [JP] will think about proper back up strategy over the Xmas period. 
 
 
-## 2025-08-06
+# 2025-08-06
 **[JP]**  Julien Peloton |
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
@@ -335,7 +374,7 @@ Can keep like a week worth of detections!
 
 * front end: [JL] to look at after email sorted. [JP] recommends DASH. will send jack examples. 
 
-## 2025-06-17
+# 2025-06-17
 **[JP]**  Julien Peloton |
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
@@ -451,7 +490,7 @@ At some point [HS] reported on the jupyter notebooks
 
 ----
 
-## 2025-06-03
+# 2025-06-03
 
 ### :notebook: Agenda 
 * [PR #22](https://github.com/tarxiv/tarxiv/pull/22)
@@ -511,7 +550,7 @@ Kyle (K), Julien (J), Heloise (H)
 ---
 
 
-## 2025-04-23
+# 2025-04-23
 Kyle (K), Julien (J), Heloise (H)
 
 ### :notebook: Agenda
