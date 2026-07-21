@@ -1,15 +1,61 @@
-# 026-06-05
+
+# 2026-07-21
 **[JL]** Jack Leland |
 **[KH]** Kyle Hart |
 **[HS]** Heloise Stevance | 
 
 ## Agreed Actions
-- [ ] [KH] Push the new TarXiv schema and API mods to main 
-- [ ] [JL] ensure all works with new schema
-- [ ] [KH/JL] Disconnect ATLAS data from TarXiv front page and API 
+**Priority**
+
+* [JL] Get Bibtext box working
+* [KH] Investigate and fix missing rubin data
+
+**Else**
+
+* [JL] GH Actions
+* [KH] Get Dev env in Saclay
+* [JL] Add comments
+* [JL + HS] Improve UI + Search
+   - tags top of object page
+   - tags and search page to be combined
+   - search through multiple tags at once. Should be able to order by them 
+(HS to write better specs by end of week) 
+
+## Minutes
+### Kyle Reporting
+* New data sources - Now pulling ATLAS forced photometry 
+* Schema change complete. This includes parallel tables for the staging alerts that come from alert cross matching are there. The front end doesn’t exist for that yet 
+* Alerts are now returning quicker thanks to better indexing 
+
+
+### Jack 
+* schema change from kyle implemented in UI and Tarxiv front page updated with better lay out (see agreed actions from last time)
+
+
+### Issues
+- Missing Rubin Data including for some new objects e.g. 2024lwa
+- Missing citation box on some objects
+
+### Next:
+- Open access: search page and lightcurve page should be accessible to all
+- back end stuff: Make GH actions, make a dev env (need julien to give kyle access to hardware)
+- Adding comments: requested by Kyle and Heloise. Comments should be like tags (visible to teams or users, Not global)
+
+Global comments don't make sense because a comment important enough to be global should be an astronote. 
+
+
+# 2026-06-05
+**[JL]** Jack Leland |
+**[KH]** Kyle Hart |
+**[HS]** Heloise Stevance | 
+
+## Agreed Actions
+- [x] [KH] Push the new TarXiv schema and API mods to main 
+- [x] [JL] ensure all works with new schema
+- [x] [KH/JL] Disconnect ATLAS data from TarXiv front page and API 
 - [ ] [JL] TarXiv back up regularly (once a week). 
 - [ ] [JL] Make team admins able to remove people from Teams
-- [ ] [JL] to make small tweaks to front end:
+- [x] [JL] to make small tweaks to front end:
     * move the cards for the Aladin widget next to the table of metadata
     * move the tags card next to citation card
     * add RA DEC (HH:MM:SS,xx degree:seconds:arcsec,xx) to top of the page
