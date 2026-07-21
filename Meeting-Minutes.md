@@ -7,15 +7,15 @@
 ## Agreed Actions
 **Priority**
 
-* [JL] Get Bibtext box working
-* [KH] Investigate and fix missing rubin data
+- [ ] [JL] Get Bibtext box working
+- [ ] [KH] Investigate and fix missing rubin data
 
 **Else**
 
-* [JL] GH Actions
-* [KH] Get Dev env in Saclay
-* [JL] Add comments
-* [JL + HS] Improve UI + Search
+- [ ] [JL] GH Actions
+- [ ] [KH] Get Dev env in Saclay
+- [ ]  [JL] Add comments
+- [ ] [JL + HS] Improve UI + Search
    - tags top of object page
    - tags and search page to be combined
    - search through multiple tags at once. Should be able to order by them 
